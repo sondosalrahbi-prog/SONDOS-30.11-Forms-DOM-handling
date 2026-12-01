@@ -9,4 +9,24 @@
 // Only spaces and click: "Please type your name".
 // "  Omar  " and click: "Hello, Omar".
 
+const input = document.querySelector("#name");
+const btn = document.querySelector("#greet");
+const message = document.querySelector("#message");
+
+btn.addEventListener("click", () => {
+    const empty = input.value.trim();
+    if (empty === "") {
+
+        message.textContent = "Please type your name"
+
+    }
+
+    else {
+
+        message.textContent = `Hello, ${input.value} !`
+    }
+
+})
+
+
 // your code

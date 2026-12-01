@@ -8,8 +8,14 @@
 // Type "Aisha" and click: "Hello, Aisha".
 
 
+const input = document.querySelector("#name");
+const btn = document.querySelector("#greet");
+const message = document.querySelector("#message");
 
-
+btn.addEventListener("click", ()=> {
+    const name = input.value.trim();
+    message.textContent = `Hello, ${name} !`
+})
 
 
 // your code -- 
