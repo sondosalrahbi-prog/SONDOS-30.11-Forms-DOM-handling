@@ -10,3 +10,19 @@
 // Type a name and submit: green "Saved", no error.
 
 // your code
+const form = document.querySelector("#form");
+const name = document.querySelector("#name");
+const error = document.querySelector("#error");
+const success = document.querySelector("#success");
+
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    if (name.value.trim() === "") {
+        error.textContent = "Name is required";
+        success.textContent = "";
+    } else {
+        success.textContent = "Saved";
+        error.textContent = "";
+    }
+});

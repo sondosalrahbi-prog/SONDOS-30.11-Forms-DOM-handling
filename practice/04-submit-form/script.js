@@ -10,3 +10,12 @@
 // The page does not reload.
 
 // your code
+const form = document.querySelector("#form");
+const name = document.querySelector("#name");
+const message = document.querySelector("#message");
+
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    message.textContent = `Thank you, ${name.value}`;
+});

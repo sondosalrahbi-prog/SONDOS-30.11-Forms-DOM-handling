@@ -10,3 +10,26 @@
 // 15: error. 16: "Welcome". 61: error.
 
 // your code
+const form = document.querySelector("#form");
+const age = document.querySelector("#age");
+const error = document.querySelector("#error");
+const success = document.querySelector("#success");
+
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    error.textContent = "";
+    success.textContent = "";
+
+    const value = Number(age.value);
+
+    if (age.value === "") {
+        error.textContent = "Age is required";
+
+    } else if (value < 16 || value > 60) {
+        error.textContent = "Age must be between 16 and 60";
+
+    } else {
+        success.textContent = "Welcome";
+    }
+});
