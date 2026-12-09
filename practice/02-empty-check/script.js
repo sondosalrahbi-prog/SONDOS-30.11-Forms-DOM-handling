@@ -14,15 +14,11 @@ const btn = document.querySelector("#greet");
 const message = document.querySelector("#message");
 
 btn.addEventListener("click", () => {
-    const empty = input.value.trim();
-    if (empty === "") {
-
-        message.textContent = "Please type your name"
-
+    const name  = input.value.trim();
+    if (name === "") {
+        message.textContent = "Please type your name";
     }
-
     else {
-
         message.textContent = `Hello, ${input.value} !`
     }
 
